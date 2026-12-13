@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 动作短片导演"
+  short_description: "上传人物或让 Blender 原创建模，自定义美术、动作、运镜和声音，渲染三维短片"
+  default_prompt: "用 $blender-action-film 做一段 20 秒的跑酷短片，有模型就用我的，没有就用 Blender 建模，风格由你设计，交付成片。"
